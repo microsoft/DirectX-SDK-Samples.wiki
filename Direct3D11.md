@@ -56,6 +56,10 @@ This Direct3D 11 sample demonstrates use of Shader Model 5 shader interfaces and
 
 This sample is a bare-bones DXUT application provided as a convenient starting point for your own Windows desktop Direct3D 11 application. This is the minimum needed to get a DXUT-based application running, but it does nothing but clear the screen to a background color. This sample also includes a Direct3D 9 fallback and uses the older DXUT11.
 
+## EmptyProject11.1 (NEW)
+
+Version of EmptyProject11 that uses the latest DXUT and does not have a Direct3D 9 fallback.
+
 ## FluidCS11 (UPDATED)
 
 This sample illustrates how to implement a simple optimized 2D particle fluid simulation. It uses a technique called Smoothed Particle Hydrodynamics to perform the fluid simulation based on the paper “Particle-Based Fluid Simulation for Interactive Applications” by Matthias Müller. To further optimize the simulation for the GPU, a spatial grid is implemented based on the article “Broad-Phase Collision Detection with CUDA” by Scott Le Grand.
@@ -87,6 +91,10 @@ DirectX 11 introduces three new stages to the graphics pipeline: the Hull-Shader
 ## SimpleSample11 (August 2009)
 
 Basic starting point for new Direct3D 11 samples. This sample also includes a Direct3D 9 fallback and uses the older DXUT11.
+
+## SimpleSample11.1 (NEW)
+
+Version of SimpleSample11 that uses the latest DXUT and does not have a Direct3D 9 fallback.
 
 ## SubD11 (UPDATED)
 
