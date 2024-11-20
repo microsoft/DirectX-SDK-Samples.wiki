@@ -1,6 +1,6 @@
 # Miscellaneous Samples
 
-## CoreDetection
+## CoreDetection (UPDATED)
 
 This is the DirectX SDK's CoreDetection Windows desktop sample updated to eliminate all dependencies on legacy DirectX SDK content.
 
@@ -11,7 +11,8 @@ See the [Coding For Multiple Cores on Xbox 360 and Microsoft Windows](https://do
 > For AMD, particularly the Ryzen CPUs, see [GPUOpen](https://github.com/GPUOpen-LibrariesAndSDKs/cpu-core-counts).
 
 > For Intel, particularly the new Hybrid designs with P- and E-cores, see [GameTechDev](https://github.com/GameTechDev/HybridDetect).
-## VideoMemory
+
+## VideoMemory (UPDATED)
 
 This is the DirectX SDK's VideoMemory sample updated to use the Windows SDK without any dependencies on legacy DirectX SDK content.
 
