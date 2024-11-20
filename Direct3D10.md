@@ -26,7 +26,7 @@ This Direct3D 10 sample shows an example of rendering to all 6 faces of a cube m
 
 DDS texture loading without using the D3DX helper functions.
 
-> Includes the fixes from [this blog post](https://walbourn.github.io/ddswithoutd3dx-sample-update/)
+> Includes the fixes from [this blog post](https://walbourn.github.io/ddswithoutd3dx-sample-update/).
 
 ## DeferredParticles (August 2008)
 
