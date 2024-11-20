@@ -6,21 +6,39 @@ To build with Visual Studio you need to install the *"C++ v14.29 (16.11) MFC for
 
 > Games and new projects should strongly prefer to use [[XAudio2]] instead of legacy DirectSound for playback, and use Windows Core Audio (WASAPI) for audio capture.
 
-## AdjustSound (August 2007)
+## AdjustSound (December 2002)
 
-## AmplitudeModulation (August 2007)
+This sample shows how to create a DirectSound secondary buffer to play a WAV file, and how to change the parameters of the buffer.
 
-## CaptureSound (August 2007)
+## AmplitudeModulation (December 2002)
 
-## EnumDevices (August 2007)
+This sample shows how to play a wave file in a DirectSound secondary buffer.
 
-## FullDuplexFilter (August 2007)
+## CaptureSound (December 2002)
 
-## Play3DSound (August 2007)
+This application shows how to capture waveforms in a file.
 
-## PlaySound (August 2007)
+## EnumDevices (December 2002)
 
-## SoundFX (August 2007)
+The Enumerate DirectSound Devices sample shows how to enumerate and create playback and capture devices.
 
-## VoiceManagement (August 2007)
+## FullDuplexFilter (December 2002)
+
+The Full Duplex Filter sample application shows how to capture and play back sounds at the same time.
+
+## Play3DSound (December 2002)
+
+The Play 3D Sound sample shows how to create a 3-D sound buffer and manipulate its properties.
+
+## PlaySound (December 2002)
+
+This sample shows how to play a wave file in a DirectSound secondary buffer.
+
+## SoundFX (December 2002)
+
+The SoundFX sample shows how to use DMOs with DirectSound and how to manipulate effect parameters.
+
+## VoiceManagement (December 2002)
+
+This sample shows how to implement dynamic voice management when creating DirectSound secondary buffers.
 
