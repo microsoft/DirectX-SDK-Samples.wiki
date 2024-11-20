@@ -1,5 +1,3 @@
-# XInput Samples
-
 This is a collection of the DirectX SDK's original XInput samples updated to use the Windows SDK without any dependencies on legacy DirectX SDK content.
 
 * **RumbleController** - This sample demonstrates XInput's force-feedback rumble API, XInputSetState. This API is available in all versions of XInput.
