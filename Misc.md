@@ -12,6 +12,10 @@ See the [Coding For Multiple Cores on Xbox 360 and Microsoft Windows](https://do
 
 > For Intel, particularly the new Hybrid designs with P- and E-cores, see [GameTechDev](https://github.com/GameTechDev/HybridDetect).
 
+## GDFTrace (UPDATED)
+
+The Game Definition File Validator (`GDFTrace.exe`) utility is a debugging aid for working with Game Definition File Editor (GDF) files for Windows Vista, Windows 7, Windows 8, and Windows 8.1 Preview. It is a command-line tool for validating the XML against the schema, displaying a 'human readable' summary, and generating validation warnings. It can be used either directly extracting the GDF from the containing EXE/DLL file, or against the 'raw' XML file.
+
 ## VideoMemory (UPDATED)
 
 This is the DirectX SDK's VideoMemory sample updated to use the Windows SDK without any dependencies on legacy DirectX SDK content.
