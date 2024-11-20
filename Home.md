@@ -22,3 +22,14 @@ The DirectX SDK itself is deprecated and legacy per [Microsoft Docs](https://lea
 |XNAMath| See [DirectXMath](https://github.com/microsoft/DirectXMath).|
 |DirectX Capabilities Viewer| See [DxCapsViewer](https://github.com/microsoft/DxCapsViewer).|https://github.com/walbourn/directx-sdk-legacy-samples.git
 |UVAtlas isochart texture atlas| See [UVAtlas](https://github.com/Microsoft/UVAtlas).
+
+# Content
+
+The bulk of the samples are just updated versions of the original samples that shipped in the legacy DirectX SDK. Specific differences are noted here:
+
+[[Direct3D]]
+[[Direct3D10]]
+[[Direct3D11]]
+
+
+
