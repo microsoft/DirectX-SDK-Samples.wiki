@@ -2,20 +2,20 @@ This is a collection of the DirectX SDK's original XAudio2 samples updated to us
 
 The `XAudio2Samples_201x_Win10` projects build using XAudio 2.9 which requires Windows 10 or Windows 11. The `XAudio2Samples_NuGetRedist_201xK` projects build using XAudio 2.9 via the [XAudio2Redist](https://aka.ms/XAudio2Redist) and supports Windows 7 SP1, Windows 8.0, Windows 8.1, or Windows 10.
 
-## XAudio2BasicSound
+## XAudio2BasicSound (UPDATED)
 
 This sample demonstrates the XAudio2 API by showing you how to initialize the XAudio2 engine, create a mastering voice, and play sample files.
 
-## XAudio2AsyncStream
+## XAudio2AsyncStream (UPDATED)
 This sample shows you how to play streaming audio using asynchronous file I/O  and the XAudio2 API.
 
 > Note: Originally called "XAudio2BasicStream" in the legacy DirectX SDK.
 
-## XAudio2Sound3D
+## XAudio2Sound3D (UPDATED)
 
 This sample shows you how to use the X3DAudio API with XAudio2 for playing spatialized audio.
 
-## XAudio2CustomAPO
+## XAudio2CustomAPO (UPDATED)
 
 This sample shows you how to create and use custom APOs with XAudio2.
 
