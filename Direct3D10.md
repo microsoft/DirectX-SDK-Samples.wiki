@@ -1,6 +1,6 @@
 # Direct3D 10 Samples
 
-These samples all require the legacy D3DX10 and D3DCompiler_43 components provided by the [Microsoft.DXSDK.D3DX](https://www.nuget.org/packages/Microsoft.DXSDK.D3DX) NuGet package. For more information on the package, see [this blog post](https://walbourn.github.io/legacy-d3dx-on-nuget/). Some of these samples also use the FX10 system which is provided 'inbox' with Windows, but has been since deprecated.
+These samples all require the legacy D3DX10 and D3DCompiler_43 components provided by the [Microsoft.DXSDK.D3DX](https://www.nuget.org/packages/Microsoft.DXSDK.D3DX) NuGet package. For more information on the package, see [this blog post](https://walbourn.github.io/legacy-d3dx-on-nuget/). Some of these samples also use the Effects for Direct3D 10 (FX10) library which is provided 'inbox' with Windows, but has been since deprecated.
 
 ## 10BitScanout10 (August 2009)
 
