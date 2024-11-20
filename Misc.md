@@ -4,7 +4,7 @@
 
 The Autorun sample shows how to properly work with UAC and process elevation when building an autorun executable to start the installation process for a game and launch the game itself. 
 
-> Use of Autorun is no longer recommended for security reasons, so this sample has not been updated to build with modern tools.
+> Use of Autorun is no longer recommended for security reasons.
 
 ## CoreDetection (UPDATED)
 
