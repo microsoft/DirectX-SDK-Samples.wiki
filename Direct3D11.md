@@ -134,7 +134,9 @@ This sample attempts to emulate certain aspects of the Direct3D 9 fixed function
 
 ### InstancingFX11 (NEW)
 
-This is the Direct3D 10 Instancing sample updated for Direct3D 11.
+This sample shows an example of using instancing to render a complex scene using few draw calls.
+
+> This is the Direct3D 10 Instancing sample updated for Direct3D 11.
 
 ## Tutorials (UPDATED/NEW)
 
