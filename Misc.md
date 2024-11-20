@@ -86,7 +86,7 @@ The Time Limits feature in Windows Parental Controls enables a parent to control
 
 The PIX Plugin Sample shows how to implement a plugin for the PIX for Windows tool, allowing you to define your own counters.
 
-> Legacy sample for PIX for Windows (DXSDK) version which no longer applies.
+> Legacy sample for PIX for Windows (DXSDK) version which no longer applies, so this sample has not been updated to build with modern tools and requires headers from the legacy DirectX SDK to build.
 
 ## VideoMemory (UPDATED)
 
