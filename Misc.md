@@ -44,7 +44,7 @@ The DxDiagReport sample shows how to use the DxDiag COM interface by the instant
 
 DXInstall is an example of how to use DirectXSetup interfaces to install the DirectX subsystem and DirectX drivers.  It shows how to use a callback function to present messages and get user input through a custom interface, in this case a simple modeless dialog box.
 
-> Use of the legacy DirectX End-User Runtime is strongly discouraged. See [this blog post](https://walbourn.github.io/not-so-direct-setup/).
+> Use of the legacy DirectX End-User Runtime is strongly discouraged. See [this blog post](https://walbourn.github.io/not-so-direct-setup/), so this sample has not been updated to build with modern tools and requires headers from the legacy DirectX SDK to build.
 
 ## FirewallInstallHelper (December 2005)
 
