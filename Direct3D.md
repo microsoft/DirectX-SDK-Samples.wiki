@@ -1,5 +1,7 @@
 # Direct3D 9 Samples
 
+These samples all require the legacy D3DX9 and D3DCompiler_43 components provided by the [Microsoft.DXSDK.D3DX](https://www.nuget.org/packages/Microsoft.DXSDK.D3DX) NuGet package. For more information on the package, see [this blog post](https://walbourn.github.io/legacy-d3dx-on-nuget/).
+
 ## AntiAlias (October 2004)
 
 Multisampling attempts to reduce aliasing by mimicking a higher resolution display; multiple sample points are used to determine each pixel's color. This sample shows how the various multisampling techniques supported by your video card affect the scene's rendering. Although multisampling effectively combats aliasing, under particular situations it can introduce visual artifacts of its own. As illustrated by the sample, centroid sampling seeks to eliminate one common type of multisampling artifact. Support for centroid sampling is supported under Pixel Shader 2.0.
