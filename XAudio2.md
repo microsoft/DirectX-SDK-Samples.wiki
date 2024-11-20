@@ -1,4 +1,4 @@
-This is a collection of the DirectX SDK's original XAudio2 samples updated to use Visual Studio 2015 and the Windows SDK 8.1 without any dependencies on legacy DirectX SDK content.
+This is a collection of the DirectX SDK's original XAudio2 samples updated to use modern Visual Studio and the Windows SDK without any dependencies on legacy DirectX SDK content.
 
 * **XAudio2BasicSound** - This sample demonstrates the XAudio2 API by showing you how to initialize the XAudio2 engine, create a mastering voice, and play sample files.
 * **XAudio2AsyncStream** - This sample shows you how to play streaming audio using asynchronous file I/O  and the XAudio2 API. _Note: Originally called "XAudio2BasicStream" in the legacy DirectX SDK._
