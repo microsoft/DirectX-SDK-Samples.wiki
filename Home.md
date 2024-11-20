@@ -37,5 +37,8 @@ The bulk of the samples are just updated versions of the original samples that s
   * [[XAudio2]]
   * [[XInput]]
 
+# Porting Notes
 
+When using "DXUT" or "DXUT11", you must add the files ``dxerr.h`` and ``dxerr.cpp`` to the project and remove the reference to ``dxerr.lib``, in addition to adding the `Microsoft.DXSDK.D3DX` NuGet package.
 
+The "DXUT11.1" project requires additional porting changes which can be found [here](https://github.com/microsoft/DXUT/wiki/DXUT#differences-from-the-original-dxut11).
