@@ -6,7 +6,7 @@ This is a collection of the DirectX SDK's original XInput samples updated to use
 
 This sample demonstrates XInput's force-feedback rumble API, XInputSetState. This API is available in all versions of XInput.
 
-## SimpleController**
+## SimpleController (UPDATED)
 
 This sample demonstrates XInput's most basic API, XInputGetState. This API is available in all versions of XInput.
 
