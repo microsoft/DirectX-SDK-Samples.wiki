@@ -25,7 +25,7 @@ The DirectX SDK itself is deprecated and legacy per [Microsoft Docs](https://lea
 
 # Content
 
-The bulk of the samples are just updated versions of the original samples that shipped in the legacy DirectX SDK. Specific differences are noted here:
+The bulk of the samples are just updated versions of the original samples that shipped in the legacy DirectX SDK. Specific differences are noted in the description of the samples provided below.
 
 * C++
   * [[Direct3D]]
