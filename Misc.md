@@ -56,7 +56,7 @@ See [Windows Firewall for Game Developers](https://docs.microsoft.com/en-us/wind
 
 This sample gets and sets game statistics viewed by the Windows 7 version of Game Explorer
 
-> Game Explorer was removed in Windows 10, so this sample is no longer applicable.
+> Game Explorer was removed in Windows 10, so this sample is no longer applicable, so this sample has not been updated to build with modern tools.
 
 ## GameuxInstallHelper (August 2009)
 
