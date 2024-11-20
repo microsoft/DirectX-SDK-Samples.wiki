@@ -56,7 +56,7 @@ See [Windows Firewall for Game Developers](https://docs.microsoft.com/en-us/wind
 
 This sample gets and sets game statistics viewed by the Windows 7 version of Game Explorer
 
-> Game Explorer was removed in Windows 10, so this sample is no longer applicable, so this sample has not been updated to build with modern tools.
+> Game Explorer was removed in Windows 10, so this sample will fail on newer versions of Windows.
 
 ## GameuxInstallHelper (August 2009)
 
@@ -75,8 +75,6 @@ The Game Definition File Validator (`GDFTrace.exe`) utility is a debugging aid f
 ## InstallOnDemand(December 2004)
 
 This sample demonstrates two useful installation techniques for games: install-on-demand and background installation. The sample is broken up into features, and when it is installed, some features are advertised to reduce installation time. Then when the sample is run, advertised features can be installed in the background without interfering the user's experience.
-
-> Legacy demo project which no longer applies, so this sample has not been updated to build with modern tools.
 
 ## ParentalControlTimeLimits(June 2007)
 
