@@ -110,6 +110,8 @@ This sample demonstrates how to use the cascaded shadow map (CSM) algorithm with
 
 This Direct3D 11 sample demonstrates how to use the WM_TOUCH messages in an RTS style game.
 
+> For modern versions of Windows, touch should be implemented using ``WM_POINTER``.
+
 ## Effects for Direct3D 11
 
 ### BasicHLSLFX11 (NEW)
