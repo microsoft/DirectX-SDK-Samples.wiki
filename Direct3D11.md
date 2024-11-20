@@ -14,7 +14,7 @@ This sample, contributed by AMD, presents a Direct3D 11 Shader Model 5.0 acceler
 
 DDS texture loading without using the D3DX helper functions.
 
-> Includes the fixes from [this blog post](https://walbourn.github.io/ddswithoutd3dx-sample-update/)
+> Includes the fixes from [this blog post](https://walbourn.github.io/ddswithoutd3dx-sample-update/). It is strongly recommended you make use [DDSTextureLoader](https://github.com/microsoft/DirectXTex/tree/main/DDSTextureLoader).
 
 ## DecalTessellation11 (June 2010)
 
