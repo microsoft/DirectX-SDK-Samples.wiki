@@ -1,6 +1,6 @@
 This is a collection of the DirectX SDK's original XAudio2 samples updated to use modern Visual Studio and the Windows SDK without any dependencies on legacy DirectX SDK content.
 
-The `XAudio2Samples_201x_Win10` projects build using XAudio 2.9 which requires Windows 10. The `XAudio2Samples_NuGetRedist_201xK` projects build using XAudio 2.9 via the [XAudio2Redist](https://aka.ms/XAudio2Redist) and supports Windows 7 SP1, Windows 8.0, Windows 8.1, or Windows 10.
+The `XAudio2Samples_201x_Win10` projects build using XAudio 2.9 which requires Windows 10 or Windows 11. The `XAudio2Samples_NuGetRedist_201xK` projects build using XAudio 2.9 via the [XAudio2Redist](https://aka.ms/XAudio2Redist) and supports Windows 7 SP1, Windows 8.0, Windows 8.1, or Windows 10.
 
 ## XAudio2BasicSound
 
