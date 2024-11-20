@@ -34,7 +34,7 @@ This sample demonstrates the basic usage of the DirectX 11 Compute Shader 4.0 fe
 
 This sample, contributed by AMD, presents a Direct3D 11 Shader Model 5.0 accelerated technique that uses non-stationary, dynamic-weight matrices for unique per-sample filter weights (these don't necessarily represent a seperable filter) for a contact hardening shadow effect
 
-## DDSWithoutD3DX11 (August 2009)
+## DDSWithoutD3DX11 (UPDATED)
 
 DDS texture loading without using the D3DX helper functions.
 
@@ -116,12 +116,20 @@ This sample loads a mesh, create vertex and pixel shaders from files, and then u
 
 > This is an Effects 11 version of the Direct3D 11 sample DynamicShaderLinkage11.
 
-## FixedFuncEMUFX11 (NEW)
+### FixedFuncEMUFX11 (NEW)
 
 This sample attempts to emulate certain aspects of the Direct3D 9 fixed function pipeline in a Direct3D 11 environment.
 
 > This is a Direct3D 11 version of the Direct3D 10 FixedFuncEMU sample.
 
-## InstancingFX11 (NEW)
+### InstancingFX11 (NEW)
 
 This is the Direct3D 10 Instancing sample updated for Direct3D 11.
+
+## Tutorials (UPDATED/NEW)
+
+Tutorials 1 through 7 are the DirectX SDK's Direct3D 11 tutorial series updated to use the Windows SDK without any dependencies on legacy DirectX SDK content.
+
+Tutorials 8 - 10 are [DXUT for Direct3D 11 framework](http://go.microsoft.com/fwlink/?LinkId=320437) tutorials.
+
+Tutorials 11 - 14 are [Effects 11 library](http://go.microsoft.com/fwlink/p/?LinkId=271568) tutorials.
