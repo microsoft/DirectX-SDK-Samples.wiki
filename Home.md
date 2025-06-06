@@ -42,3 +42,8 @@ The bulk of the samples are just updated versions of the original samples that s
 When using "DXUT" or "DXUT11", you must add the files ``dxerr.h`` and ``dxerr.cpp`` to the project and remove the reference to ``dxerr.lib``, in addition to adding the `Microsoft.DXSDK.D3DX` NuGet package. See [this blog post](https://walbourn.github.io/wheres-dxerr-lib/).
 
 The "DXUT11.1" project requires additional porting changes which can be found [here](https://github.com/microsoft/DXUT/wiki/DXUT#differences-from-the-original-dxut11).
+
+# Visual Studio 2022
+
+All the projects can be upgraded to Visual Studio 2022 'v143'. You can also build them with VS 2022 using the VS 2019 toolset by installing *MSVC v142 - VS 2019 C++ x64/x86 build tools (v14.29)* (``Microsoft.VisualStudio.ComponentGroup.VC.Tools.142.x86.x64``).
+
